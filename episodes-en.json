@@ -378,5 +378,15 @@
     "bytes": 4333495,
     "seconds": 241,
     "published": "2026-11-26T16:00:00+00:00"
+  },
+  {
+    "slug": "039-vaccine",
+    "title": "I tried to sell a vaccine to the Mandan in 1837. The government refused to send the real one",
+    "summary": "I took one dose of a vaccine, ninety-seven dollars ninety-nine, into a time machine. I tried to sell it to a cooper's wife in Boston in 1721, when smallpox inoculation killed two percent and the disease almost fifteen; to the physician Thomas Dimsdale in St Petersburg in 1768, who received ten thousand pounds from Catherine the Great; and to a Mandan trapper at Fort Clark in 1837, when the US Secretary of War refused to vaccinate her tribe, and it fell from two thousand to a hundred and thirty-eight. Who paid the most, and why, says something about what a vaccine is really worth.\n\nChapters:\n0:00 The vaccine and the rules\n0:35 Boston, 1721: Miriam\n3:00 St Petersburg, 1768: Dimsdale\n5:30 Fort Clark, 1837: Hazha\n7:30 Back to today\n\nSources:\n- The Boston smallpox epidemic of 1721 and Onesimus: see research/research.md\n- Thomas Dimsdale and Catherine the Great, 1768: see research/research.md\n- The 1837 epidemic, the Mandan, and the Indian Vaccination Act of 1832: see research/research.md\n- CDC vaccine price list (private sector, MMR): see research/research.md\n- US federal minimum wage: https://www.usa.gov/minimum-wage\n- All sources are listed in research/research.md of the episode.\nBackgrounds are AI-generated illustrations made locally; the characters are drawn.",
+    "file": "audio/039-vaccine.en.mp3",
+    "url": "https://itsik1.github.io/selltothepast-podcast/audio/039-vaccine.en.mp3",
+    "bytes": 4764823,
+    "seconds": 268,
+    "published": "2026-11-28T16:00:00+00:00"
   }
 ]
