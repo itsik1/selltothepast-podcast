@@ -388,5 +388,15 @@
     "bytes": 4764823,
     "seconds": 268,
     "published": "2026-11-28T16:00:00+00:00"
+  },
+  {
+    "slug": "040-batteries",
+    "title": "I tried to sell batteries to a cobbler in 1942 Chicago. He had the money, not the permission",
+    "summary": "I took four batteries, seven dollars forty-nine, into a time machine. I tried to sell them to a boy in Ohio in 1897 building a telegraph line with jars of bluestone; to the battery man of a New York telegraph office in 1880, who tended thousands of cells worth seven years of work; and to a German-American cobbler in Chicago in January 1942, declared an \"enemy alien\" and ordered to hand every torch to the police. Who paid the most, and why, says something about what a battery is really worth. The last episode of the season.\n\nChapters:\n0:00 The batteries and the rules\n0:35 Ohio, 1897: Wesley\n3:00 New York, 1880: Edgar\n5:30 Chicago, 1942: Hans\n7:30 Back to today\n\nSources:\n- The 1897 Sears catalogue and US wages in 1899: see research/research.md\n- Telegraph office battery rooms: see research/research.md\n- The January 1942 enemy-alien orders (National Japanese American Historical Society): see research/research.md\n- The federal minimum wage 1939-1945: see research/research.md\n- US federal minimum wage today: https://www.usa.gov/minimum-wage\n- All sources are listed in research/research.md of the episode.\nBackgrounds are AI-generated illustrations made locally; the characters are drawn.",
+    "file": "audio/040-batteries.en.mp3",
+    "url": "https://itsik1.github.io/selltothepast-podcast/audio/040-batteries.en.mp3",
+    "bytes": 4389914,
+    "seconds": 245,
+    "published": "2026-11-30T16:00:00+00:00"
   }
 ]
