@@ -1,0 +1,173 @@
+{
+  "generated_at": "2026-12-12T20:29:58+00:00",
+  "site": "https://itsik1.github.io/selltothepast-podcast",
+  "feed_url": "https://itsik1.github.io/selltothepast-podcast/feed.xml",
+  "feed": {
+    "ok": true,
+    "http": 200,
+    "title": "למכור לעבר",
+    "cover": "https://itsik1.github.io/selltothepast-podcast/cover.jpg",
+    "episodes": 1,
+    "latest": {
+      "title": "ניסיתי למכור כיכר לחם מהסופר לאנשים ב‑1795. הנה כמה הם שילמו",
+      "published": "2026-09-05T22:30:27+00:00",
+      "days_ago": 97.9,
+      "duration": "00:06:53",
+      "audio": "https://itsik1.github.io/selltothepast-podcast/audio/001-bread.mp3",
+      "bytes": 6912140,
+      "audio_http": 200,
+      "audio_bytes_match": true
+    },
+    "days_since_last_episode": 97.9,
+    "items": [
+      {
+        "title": "ניסיתי למכור כיכר לחם מהסופר לאנשים ב‑1795. הנה כמה הם שילמו",
+        "published": "2026-09-05T22:30:27+00:00",
+        "days_ago": 97.9,
+        "duration": "00:06:53",
+        "audio": "https://itsik1.github.io/selltothepast-podcast/audio/001-bread.mp3",
+        "bytes": 6912140,
+        "audio_http": 200,
+        "audio_bytes_match": true
+      }
+    ]
+  },
+  "apple": {
+    "ok": true,
+    "listed": false,
+    "note": "not in the Apple Podcasts directory yet (search by name and by feed URL)"
+  },
+  "spotify": {
+    "ok": true,
+    "configured": true,
+    "listed": true,
+    "name": "ניסיתי למכור כיכר לחם מהסופר לאנשים ב‑1795. הנה כמה הם שילמו",
+    "url": "https://open.spotify.com/show/5PPn0eIrTTG8jsEskBQgu9",
+    "id": "5PPn0eIrTTG8jsEskBQgu9",
+    "artwork": "https://image-cdn-fa.spotifycdn.com/image/ab67656300005f1f46dfc9bd6ef4826cd117e350",
+    "source": "oembed"
+  },
+  "youtube": {
+    "ok": true,
+    "configured": true,
+    "channel_id": "UCfSDwjbObdiVMci7Tfk4rvA",
+    "url": "https://www.youtube.com/channel/UCfSDwjbObdiVMci7Tfk4rvA",
+    "channel_title": "למכור לעבר · Sell to the Past",
+    "videos_in_feed": 15,
+    "videos": [
+      {
+        "title": "35 years of wages for one clock #Shorts",
+        "url": "https://www.youtube.com/watch?v=Vz8S06tke2k",
+        "published": "2026-12-06T16:00:26+00:00",
+        "days_ago": 6.2,
+        "views": 46
+      },
+      {
+        "title": "A week of work for one photo #Shorts",
+        "url": "https://www.youtube.com/watch?v=gZbqXdB217k",
+        "published": "2026-12-05T16:00:29+00:00",
+        "days_ago": 7.2,
+        "views": 66
+      },
+      {
+        "title": "6.5 hours of work for a kilo of bananas #Shorts",
+        "url": "https://www.youtube.com/watch?v=akxpCzYFSc8",
+        "published": "2026-12-04T16:00:17+00:00",
+        "days_ago": 8.2,
+        "views": 80
+      },
+      {
+        "title": "2 days of work for one can of milk #Shorts",
+        "url": "https://www.youtube.com/watch?v=7Nvqv8VuJgc",
+        "published": "2026-12-03T16:00:28+00:00",
+        "days_ago": 9.2,
+        "views": 119
+      },
+      {
+        "title": "3 days of work for a kilo of sugar #Shorts",
+        "url": "https://www.youtube.com/watch?v=7cX7NNyD6sw",
+        "published": "2026-12-02T16:00:28+00:00",
+        "days_ago": 10.2,
+        "views": 91
+      },
+      {
+        "title": "12 hours of work for one loaf of bread #Shorts",
+        "url": "https://www.youtube.com/watch?v=V0YUlbYf7S0",
+        "published": "2026-12-01T16:00:39+00:00",
+        "days_ago": 11.2,
+        "views": 46
+      },
+      {
+        "title": "196 minutes for a torch, forbidden to one man #Shorts",
+        "url": "https://www.youtube.com/watch?v=55AKNA7txpk",
+        "published": "2026-12-01T16:00:19+00:00",
+        "days_ago": 11.2,
+        "views": 32
+      },
+      {
+        "title": "17 hours of work for 5 battery cells #Shorts",
+        "url": "https://www.youtube.com/watch?v=QFGHrFsx9w0",
+        "published": "2026-11-30T23:00:05+00:00",
+        "days_ago": 11.9,
+        "views": 62
+      },
+      {
+        "title": "I tried to sell batteries to a cobbler in 1942 Chicago. He had the money, not the permission",
+        "url": "https://www.youtube.com/watch?v=cOYZyw55oHE",
+        "published": "2026-11-30T16:00:30+00:00",
+        "days_ago": 12.2,
+        "views": 0
+      },
+      {
+        "title": "7 years of work for one office's batteries #Shorts",
+        "url": "https://www.youtube.com/watch?v=1zkW6dc7Mg8",
+        "published": "2026-11-29T23:00:21+00:00",
+        "days_ago": 12.9,
+        "views": 12
+      },
+      {
+        "title": "138 survivors, out of 2,000 Mandan #Shorts",
+        "url": "https://www.youtube.com/watch?v=mSC5Ani3LMU",
+        "published": "2026-11-29T16:00:03+00:00",
+        "days_ago": 13.2,
+        "views": 10
+      },
+      {
+        "title": "2% mortality from inoculation, 1721 #Shorts",
+        "url": "https://www.youtube.com/watch?v=WXPKuZdy010",
+        "published": "2026-11-28T23:00:10+00:00",
+        "days_ago": 13.9,
+        "views": 8
+      },
+      {
+        "title": "I tried to sell a vaccine to the Mandan in 1837. The government refused to send the real one",
+        "url": "https://www.youtube.com/watch?v=-ryxvSXg53M",
+        "published": "2026-11-28T16:00:01+00:00",
+        "days_ago": 14.2,
+        "views": 0
+      },
+      {
+        "title": "10,000 pounds for one inoculation #Shorts",
+        "url": "https://www.youtube.com/watch?v=1kKCmtTN17k",
+        "published": "2026-11-27T23:00:24+00:00",
+        "days_ago": 14.9,
+        "views": 10
+      },
+      {
+        "title": "30 ships sank with the army's coats #Shorts",
+        "url": "https://www.youtube.com/watch?v=qbLb3ScFD5c",
+        "published": "2026-11-27T16:00:00+00:00",
+        "days_ago": 15.2,
+        "views": 12
+      }
+    ],
+    "subscribers": 9,
+    "views": 6802,
+    "video_count": 170,
+    "handle": "@selltothepast"
+  },
+  "todo": [
+    "עברו 97 ימים מהפרק האחרון",
+    "עדיין לא מופיע ב‑Apple Podcasts"
+  ]
+}
